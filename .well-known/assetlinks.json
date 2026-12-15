@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.tawfiktapon5.twa",
+        "sha256_cert_fingerprints": ["D0:B1:51:83:22:69:E1:85:67:91:D2:E3:61:E2:C9:D7:58:D5:44:7B:41:6F:40:E2:70:9C:14:84:19:04:A2:03"]
+      }
+    }]
